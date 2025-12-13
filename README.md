@@ -1,4 +1,13 @@
 # Amazon Sales Dashboard - Power BI Project
+<img width="914" height="499" alt="Screenshot 2025-12-12 231724" src="https://github.com/user-attachments/assets/d4065757-ccf4-4a9c-8518-d0c3824e6fce" />
+
+<img width="900" height="500" alt="Screenshot 2025-12-12 231843" src="https://github.com/user-attachments/assets/f8632b36-fcfd-4e69-a803-abd59f8276dd" />
+
+<img width="767" height="442" alt="Screenshot 2025-12-12 235929" src="https://github.com/user-attachments/assets/529c17cd-c931-4583-b831-b3537a9df747" />
+
+<img width="1011" height="488" alt="Screenshot 2025-12-12 231514" src="https://github.com/user-attachments/assets/71e9c733-785e-4d29-b45f-c7e943fdcc27" />
+
+
 
 ## Project Overview
 This is my first Power BI project: a complete analytical dashboard for Amazon sales (based on the AdventureWorks dataset).  
